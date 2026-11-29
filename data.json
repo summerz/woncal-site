@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-11-28T05:39:23.294620+00:00",
-  "sampleSize": 260,
+  "generatedAt": "2026-11-29T05:39:40.424983+00:00",
+  "sampleSize": 261,
   "posts": [
+    {
+      "id": "67761",
+      "title": "군종교구 주간알림 111-28(7사단 칠성교당, 53사단 충렬교당)",
+      "region": "군종교구",
+      "publishedAt": "2026-11-29T04:32:36.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67761",
+      "imageCount": 17,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 1
+    },
     {
       "id": "67759",
       "title": "강원교구 알림 (111.11.27)",
@@ -4695,6 +4706,38 @@
       "details": [
         "대상: 1,3학년 각 6학급",
         "내용: 1단계 Basic과정"
+      ]
+    },
+    {
+      "id": "67761-b2ed17eca0f8",
+      "postId": "67761",
+      "title": "월초기도 및 명절대재(각 군교당)",
+      "start": "2026-12-01",
+      "dateSpans": [
+        {
+          "start": "2026-12-01"
+        }
+      ],
+      "venue": "",
+      "region": "군종교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67761",
+      "sourceTitle": "군종교구 주간알림 111-28(7사단 칠성교당, 53사단 충렬교당)",
+      "evidence": "12월 1일 - 월초기도 및 명절대재(각 군교당)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "low",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/4f4298b8-51e5-4443-a083-2c3bb9faf1f7.png",
+      "aliases": [],
+      "regions": [
+        "군종교구"
+      ],
+      "sources": [
+        {
+          "postId": "67761",
+          "region": "군종교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67761",
+          "sourceTitle": "군종교구 주간알림 111-28(7사단 칠성교당, 53사단 충렬교당)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/4f4298b8-51e5-4443-a083-2c3bb9faf1f7.png"
+        }
       ]
     },
     {
