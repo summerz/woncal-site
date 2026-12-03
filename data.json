@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-11-29T05:39:40.424983+00:00",
-  "sampleSize": 261,
+  "generatedAt": "2026-12-03T05:47:45.495969+00:00",
+  "sampleSize": 263,
   "posts": [
+    {
+      "id": "67771",
+      "title": "광주전남교구 알림(111.12.3)",
+      "region": "광주전남교구",
+      "publishedAt": "2026-12-03T05:13:17.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67771",
+      "imageCount": 18,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 4
+    },
+    {
+      "id": "67769",
+      "title": "경남교구 공지 111.12.3.",
+      "region": "경남교구",
+      "publishedAt": "2026-12-03T01:34:54.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67769",
+      "imageCount": 0,
+      "errors": [],
+      "status": "needs_review",
+      "eventCount": 0
+    },
     {
       "id": "67761",
       "title": "군종교구 주간알림 111-28(7사단 칠성교당, 53사단 충렬교당)",
@@ -3033,7 +3055,7 @@
     },
     {
       "id": "67738-0daca05dbc97",
-      "postId": "67738",
+      "postId": "67771",
       "title": "희생영령 특별위령재",
       "start": "2026-12-29",
       "dateSpans": [
@@ -3043,17 +3065,26 @@
       ],
       "venue": "무안교당",
       "region": "광주전남교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67738",
-      "sourceTitle": "광주전남교구 알림(111.11.26)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67771",
+      "sourceTitle": "광주전남교구 알림(111.12.3)",
       "evidence": "일시 : 12월 29일(화)",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/63362eed-3317-4402-b399-77aa8f24e684.jpg",
-      "aliases": [],
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/9f53b408-7342-436f-b0df-38d5feaadb9a.jpg",
+      "aliases": [
+        "67771-9f31724fedb6"
+      ],
       "regions": [
         "광주전남교구"
       ],
       "sources": [
+        {
+          "postId": "67771",
+          "region": "광주전남교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67771",
+          "sourceTitle": "광주전남교구 알림(111.12.3)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/9f53b408-7342-436f-b0df-38d5feaadb9a.jpg"
+        },
         {
           "postId": "67738",
           "region": "광주전남교구",
@@ -3864,7 +3895,7 @@
     },
     {
       "id": "67738-dd203921a016",
-      "postId": "67738",
+      "postId": "67771",
       "title": "[순천] 소록도 은혜나눔",
       "start": "2026-12-09",
       "dateSpans": [
@@ -3874,17 +3905,26 @@
       ],
       "venue": "소록도",
       "region": "광주전남교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67738",
-      "sourceTitle": "광주전남교구 알림(111.11.26)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67771",
+      "sourceTitle": "광주전남교구 알림(111.12.3)",
       "evidence": "일시 : 12월 9일(수)",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/63362eed-3317-4402-b399-77aa8f24e684.jpg",
-      "aliases": [],
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/9f53b408-7342-436f-b0df-38d5feaadb9a.jpg",
+      "aliases": [
+        "67771-f190f18b51db"
+      ],
       "regions": [
         "광주전남교구"
       ],
       "sources": [
+        {
+          "postId": "67771",
+          "region": "광주전남교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67771",
+          "sourceTitle": "광주전남교구 알림(111.12.3)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/9f53b408-7342-436f-b0df-38d5feaadb9a.jpg"
+        },
         {
           "postId": "67738",
           "region": "광주전남교구",
@@ -4334,6 +4374,38 @@
       ]
     },
     {
+      "id": "67771-1cc6fcf91a21",
+      "postId": "67771",
+      "title": "원더풀 교법퀴즈대회",
+      "start": "2026-12-06T10:00:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-06T10:00:00+09:00"
+        }
+      ],
+      "venue": "원불교 수원교당",
+      "region": "광주전남교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67771",
+      "sourceTitle": "광주전남교구 알림(111.12.3)",
+      "evidence": "2026.12.06. 일. 오전 10:00",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a75cc7d0-8f9b-446a-9af5-37eb42af0823.jpg",
+      "aliases": [],
+      "regions": [
+        "광주전남교구"
+      ],
+      "sources": [
+        {
+          "postId": "67771",
+          "region": "광주전남교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67771",
+          "sourceTitle": "광주전남교구 알림(111.12.3)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a75cc7d0-8f9b-446a-9af5-37eb42af0823.jpg"
+        }
+      ]
+    },
+    {
       "id": "67743-55ae822d4205",
       "postId": "67743",
       "title": "제 3회 쌍능길 예술산책",
@@ -4391,17 +4463,25 @@
         "67745-0e76b3909332",
         "67746-23454300ff88",
         "67749-5a5fe27ba067",
-        "67750-4527a764c118"
+        "67750-4527a764c118",
+        "67771-1b5930dc36f8"
       ],
       "regions": [
+        "광주전남교구",
         "서울교구",
         "전북교구",
         "경기인천교구",
         "부산울산교구",
-        "중앙교구",
-        "광주전남교구"
+        "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67771",
+          "region": "광주전남교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67771",
+          "sourceTitle": "광주전남교구 알림(111.12.3)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/0c6ab8af-bf10-452c-bd49-a3e798d1537a.jpg"
+        },
         {
           "postId": "67750",
           "region": "서울교구",
