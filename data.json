@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-04T05:43:30.401411+00:00",
-  "sampleSize": 268,
+  "generatedAt": "2026-12-05T05:42:04.804380+00:00",
+  "sampleSize": 273,
   "posts": [
+    {
+      "id": "67788",
+      "title": "강원교구 알림(111.12.4)",
+      "region": "강원교구",
+      "publishedAt": "2026-12-04T08:02:52.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67788",
+      "imageCount": 11,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 1
+    },
+    {
+      "id": "67787",
+      "title": "충북교구 알림",
+      "region": "충북교구",
+      "publishedAt": "2026-12-04T05:39:14.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67787",
+      "imageCount": 13,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 3
+    },
+    {
+      "id": "67784",
+      "title": "경인교구 교구알림(12.04)",
+      "region": "경기인천교구",
+      "publishedAt": "2026-12-04T01:50:58.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67784",
+      "imageCount": 11,
+      "errors": [],
+      "status": "needs_review",
+      "eventCount": 0
+    },
+    {
+      "id": "67783",
+      "title": "서울교구 알림(12월 3일)",
+      "region": "서울교구",
+      "publishedAt": "2026-12-03T12:12:19.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+      "imageCount": 8,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 7
+    },
+    {
+      "id": "67782",
+      "title": "중앙교구 알림(12.03)",
+      "region": "중앙교구",
+      "publishedAt": "2026-12-03T10:12:54.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "imageCount": 1,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 9
+    },
     {
       "id": "67781",
       "title": "전북교구 알림(111.12.3)",
@@ -2986,6 +3041,39 @@
       ]
     },
     {
+      "id": "67782-3da53716d28e",
+      "postId": "67782",
+      "title": "2027 청소년스키캠프 안내 및 접수",
+      "start": "2027-02-17",
+      "dateSpans": [
+        {
+          "start": "2027-02-17",
+          "end": "2027-02-19"
+        }
+      ],
+      "venue": "하이원리조트(강원도 정선)",
+      "region": "중앙교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
+      "evidence": "2027년 2월 17일(수) ~ 19일(금)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": null,
+      "aliases": [],
+      "regions": [
+        "중앙교구"
+      ],
+      "sources": [
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "id": "67647-9dc0f38c050c",
       "postId": "67680",
       "title": "은혜의 나눔",
@@ -3028,7 +3116,7 @@
     },
     {
       "id": "67671-176bd6acefcf",
-      "postId": "67743",
+      "postId": "67782",
       "title": "2027 겨울 청년마음훈련(제40기 겨울 대학선방)",
       "start": "2027-01-13",
       "dateSpans": [
@@ -3039,20 +3127,28 @@
       ],
       "venue": "원불교 중앙중도훈련원",
       "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
-      "sourceTitle": "중앙교구 알림(11.26)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
       "evidence": "2027년 1월 13일(수)~17일(일) / 4박 5일",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
       "imageUrl": null,
       "aliases": [
         "67722-9dac0ae5b4a7",
-        "67743-8ee4dc96c20c"
+        "67743-8ee4dc96c20c",
+        "67782-3d7b39f24b08"
       ],
       "regions": [
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        },
         {
           "postId": "67743",
           "region": "중앙교구",
@@ -3272,6 +3368,102 @@
       ]
     },
     {
+      "id": "67783-c1d467698921",
+      "postId": "67783",
+      "title": "기도법회",
+      "start": "2026-12-21",
+      "dateSpans": [
+        {
+          "start": "2026-12-21"
+        }
+      ],
+      "venue": "",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+      "sourceTitle": "서울교구 알림(12월 3일)",
+      "evidence": "D 일시: 12월 21일",
+      "reviewStatus": "auto_unverified",
+      "confidence": "low",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/1c3e6a76-2999-40db-ab37-24a3ee7c160d.png",
+      "aliases": [],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67783",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+          "sourceTitle": "서울교구 알림(12월 3일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/1c3e6a76-2999-40db-ab37-24a3ee7c160d.png"
+        }
+      ]
+    },
+    {
+      "id": "67782-3e6ac234268b",
+      "postId": "67782",
+      "title": "학생연합법회",
+      "start": "2026-12-19T16:00:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-19T16:00:00+09:00"
+        }
+      ],
+      "venue": "북일교당",
+      "region": "중앙교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
+      "evidence": "12월 19일(토) 오후 4시",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": null,
+      "aliases": [],
+      "regions": [
+        "중앙교구"
+      ],
+      "sources": [
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "67782-f309974c53f5",
+      "postId": "67782",
+      "title": "ogether",
+      "start": "2026-12-19T16:00:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-19T16:00:00+09:00"
+        }
+      ],
+      "venue": "원불교 북일교당",
+      "region": "중앙교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
+      "evidence": "2026. 12. 19.(토) 오후 4시",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/be61e5c5-3229-4fe3-8f52-69772b014b8b.png",
+      "aliases": [],
+      "regions": [
+        "중앙교구"
+      ],
+      "sources": [
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/be61e5c5-3229-4fe3-8f52-69772b014b8b.png"
+        }
+      ]
+    },
+    {
       "id": "67778-f16de54632ba",
       "postId": "67778",
       "title": "원불교 대구경북교구청 4층 대각전",
@@ -3300,6 +3492,63 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67778",
           "sourceTitle": "대구경북교구 111.12.3. 교구알림",
           "imageUrl": "https://won.or.kr/api/files/FILE0002/download/fa3f8d0d-61ee-4902-961c-e8aa485f0e91.jpg"
+        }
+      ]
+    },
+    {
+      "id": "67678-b6b45e31784c",
+      "postId": "67783",
+      "title": "따뜻한 겨울을 선물하는 사랑의 연탄나눔은",
+      "start": "2026-12-19",
+      "dateSpans": [
+        {
+          "start": "2026-12-19"
+        }
+      ],
+      "venue": "미정(본부 지정)",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+      "sourceTitle": "서울교구 알림(12월 3일)",
+      "evidence": "일시 : 원기111년(2026) 12월 19(토)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/1c3e6a76-2999-40db-ab37-24a3ee7c160d.png",
+      "aliases": [
+        "67723-a2f444c50e7a",
+        "67750-d0c631da1a83",
+        "67783-9952b3676c65"
+      ],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67783",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+          "sourceTitle": "서울교구 알림(12월 3일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/1c3e6a76-2999-40db-ab37-24a3ee7c160d.png"
+        },
+        {
+          "postId": "67750",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67750",
+          "sourceTitle": "서울교구 알림(11월 26일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/0a301af2-987e-4e4a-b144-a739974ad5ab.png"
+        },
+        {
+          "postId": "67723",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67723",
+          "sourceTitle": "서울교구 알림(11월 19일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/d47b2723-93ee-4e04-b51e-59465cd8929b.png"
+        },
+        {
+          "postId": "67678",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67678",
+          "sourceTitle": "서울교구 알림(11월 12일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/5395705e-02a6-4b2d-84c1-bb80d6b05f24.png"
         }
       ]
     },
@@ -3341,55 +3590,6 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67748",
           "sourceTitle": "대구경북교구 111.11.26. 교구알림",
           "imageUrl": "https://won.or.kr/api/files/FILE0002/download/6ae9981b-e8b6-4e5c-912b-19c2e3feea53.jpg"
-        }
-      ]
-    },
-    {
-      "id": "67678-b6b45e31784c",
-      "postId": "67750",
-      "title": "따뜻한 겨울을 선물하는 사랑의 연탄나눔은",
-      "start": "2026-12-19",
-      "dateSpans": [
-        {
-          "start": "2026-12-19"
-        }
-      ],
-      "venue": "미정(본부 지정)",
-      "region": "서울교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67750",
-      "sourceTitle": "서울교구 알림(11월 26일)",
-      "evidence": "일시 : 원기 111년(2026) 12월 19(토)",
-      "reviewStatus": "auto_unverified",
-      "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/0a301af2-987e-4e4a-b144-a739974ad5ab.png",
-      "aliases": [
-        "67723-a2f444c50e7a",
-        "67750-d0c631da1a83"
-      ],
-      "regions": [
-        "서울교구"
-      ],
-      "sources": [
-        {
-          "postId": "67750",
-          "region": "서울교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67750",
-          "sourceTitle": "서울교구 알림(11월 26일)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/0a301af2-987e-4e4a-b144-a739974ad5ab.png"
-        },
-        {
-          "postId": "67723",
-          "region": "서울교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67723",
-          "sourceTitle": "서울교구 알림(11월 19일)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/d47b2723-93ee-4e04-b51e-59465cd8929b.png"
-        },
-        {
-          "postId": "67678",
-          "region": "서울교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67678",
-          "sourceTitle": "서울교구 알림(11월 12일)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/5395705e-02a6-4b2d-84c1-bb80d6b05f24.png"
         }
       ]
     },
@@ -3467,6 +3667,38 @@
       ]
     },
     {
+      "id": "67787-d856b3e0d288",
+      "postId": "67787",
+      "title": "2. 교화기획위원회",
+      "start": "2026-12-17T10:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-17T10:30:00+09:00"
+        }
+      ],
+      "venue": "교구사무국",
+      "region": "충북교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67787",
+      "sourceTitle": "충북교구 알림",
+      "evidence": "일시 : 12월 17일(목) 오전 10시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/fa48da6a-961a-49b9-89b2-8498ba3527ff.jpg",
+      "aliases": [],
+      "regions": [
+        "충북교구"
+      ],
+      "sources": [
+        {
+          "postId": "67787",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67787",
+          "sourceTitle": "충북교구 알림",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/fa48da6a-961a-49b9-89b2-8498ba3527ff.jpg"
+        }
+      ]
+    },
+    {
       "id": "67781-c36f2acddf07",
       "postId": "67781",
       "title": "항단회 및 지구장회의",
@@ -3527,6 +3759,38 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67780",
           "sourceTitle": "제주교구 현장소식 12.03",
           "imageUrl": "https://won.or.kr/api/files/FILE0002/download/2e733d59-9523-4955-92b4-61e3e9e2afd3.png"
+        }
+      ]
+    },
+    {
+      "id": "67787-99e0e1ed115d",
+      "postId": "67787",
+      "title": "3. 인사위원회",
+      "start": "2026-12-17",
+      "dateSpans": [
+        {
+          "start": "2026-12-17"
+        }
+      ],
+      "venue": "교구사무국",
+      "region": "충북교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67787",
+      "sourceTitle": "충북교구 알림",
+      "evidence": "일시 : 12월 17일(목) 오후",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/fa48da6a-961a-49b9-89b2-8498ba3527ff.jpg",
+      "aliases": [],
+      "regions": [
+        "충북교구"
+      ],
+      "sources": [
+        {
+          "postId": "67787",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67787",
+          "sourceTitle": "충북교구 알림",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/fa48da6a-961a-49b9-89b2-8498ba3527ff.jpg"
         }
       ]
     },
@@ -3938,6 +4202,70 @@
       ]
     },
     {
+      "id": "67782-51886ce3640a",
+      "postId": "67782",
+      "title": "군산지구협의회",
+      "start": "2026-12-13T15:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-13T15:30:00+09:00"
+        }
+      ],
+      "venue": "군산교당",
+      "region": "중앙교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
+      "evidence": "12월 13일(일) 오후 3시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": null,
+      "aliases": [],
+      "regions": [
+        "중앙교구"
+      ],
+      "sources": [
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "67783-6946424e953b",
+      "postId": "67783",
+      "title": "교구교의회 안내",
+      "start": "2026-12-13T15:00:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-13T15:00:00+09:00"
+        }
+      ],
+      "venue": "서울교구청 B1 한강교당 대각전",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+      "sourceTitle": "서울교구 알림(12월 3일)",
+      "evidence": "D 일시 : 원기 111년 12월 13일(일) 오후 3시",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/28047944-c28c-4e30-b368-e386693adb97.png",
+      "aliases": [],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67783",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+          "sourceTitle": "서울교구 알림(12월 3일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/28047944-c28c-4e30-b368-e386693adb97.png"
+        }
+      ]
+    },
+    {
       "id": "67749-42367a9a2769",
       "postId": "67781",
       "title": "제7회 전북원음합창단 정기연주회",
@@ -4101,7 +4429,7 @@
     },
     {
       "id": "67723-54200484c6ec",
-      "postId": "67750",
+      "postId": "67783",
       "title": "정항승급기도 안내",
       "start": "2026-12-12T10:30:00+09:00",
       "dateSpans": [
@@ -4111,19 +4439,27 @@
       ],
       "venue": "유튜브 오덕훈련원TV 채널",
       "region": "서울교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67750",
-      "sourceTitle": "서울교구 알림(11월 26일)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+      "sourceTitle": "서울교구 알림(12월 3일)",
       "evidence": "D 일시: 12월 12일(토) 오전 10시 30분",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/127bd537-7483-4673-a5df-48c5613c9565.png",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/703a6cde-8956-4365-b66e-2df111dd3ddf.png",
       "aliases": [
-        "67750-a5d7ff5c7f80"
+        "67750-a5d7ff5c7f80",
+        "67783-26b059eae717"
       ],
       "regions": [
         "서울교구"
       ],
       "sources": [
+        {
+          "postId": "67783",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+          "sourceTitle": "서울교구 알림(12월 3일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/703a6cde-8956-4365-b66e-2df111dd3ddf.png"
+        },
         {
           "postId": "67750",
           "region": "서울교구",
@@ -4219,6 +4555,38 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67749",
           "sourceTitle": "전북교구 알림(111.11.26)",
           "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "67783-8f8918f33d3d",
+      "postId": "67783",
+      "title": "서울봉공회 정기총회",
+      "start": "2026-12-10T10:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-10T10:30:00+09:00"
+        }
+      ],
+      "venue": "서울교구청 B1 한강교당 멀티룸",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+      "sourceTitle": "서울교구 알림(12월 3일)",
+      "evidence": "D 일시: 12월 10일 오전 10시30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/1c3e6a76-2999-40db-ab37-24a3ee7c160d.png",
+      "aliases": [],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67783",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+          "sourceTitle": "서울교구 알림(12월 3일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/1c3e6a76-2999-40db-ab37-24a3ee7c160d.png"
         }
       ]
     },
@@ -4337,6 +4705,38 @@
       ]
     },
     {
+      "id": "67783-913fdcd928e0",
+      "postId": "67783",
+      "title": "청교협 안내",
+      "start": "2026-12-08T22:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-08T22:30:00+09:00"
+        }
+      ],
+      "venue": "서울교구",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+      "sourceTitle": "서울교구 알림(12월 3일)",
+      "evidence": "D 일시 : 원기 111년 12월 8일(화) 오후 10시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/72370414-aa19-4f5c-8694-8583f785a29e.png",
+      "aliases": [],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67783",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+          "sourceTitle": "서울교구 알림(12월 3일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/72370414-aa19-4f5c-8694-8583f785a29e.png"
+        }
+      ]
+    },
+    {
       "id": "67749-b1b905e86a2a",
       "postId": "67781",
       "title": "청소년교화협의회",
@@ -4427,6 +4827,55 @@
       ]
     },
     {
+      "id": "67722-38bf0c882a78",
+      "postId": "67782",
+      "title": "마음공부 명상 선 지도자 과정",
+      "start": "2026-12-08",
+      "dateSpans": [
+        {
+          "start": "2026-12-08"
+        }
+      ],
+      "venue": "중앙총부 대각전, 중앙총부 법은관 대회의실",
+      "region": "중앙교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
+      "evidence": "12월 8일(화), 12월 15일(화)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": null,
+      "aliases": [
+        "67743-d973824cf32a",
+        "67782-638664d2b344"
+      ],
+      "regions": [
+        "중앙교구"
+      ],
+      "sources": [
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        },
+        {
+          "postId": "67743",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
+          "sourceTitle": "중앙교구 알림(11.26)",
+          "imageUrl": null
+        },
+        {
+          "postId": "67722",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67722",
+          "sourceTitle": "중앙교구 알림(11.12)",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "id": "67725-69c662b5a793",
       "postId": "67780",
       "title": "제10회 오사카 김장 김치 은혜나눔",
@@ -4481,47 +4930,6 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67725",
           "sourceTitle": "제주교구 현장소식 11.20",
           "imageUrl": "https://won.or.kr/api/files/FILE0002/download/b118cf91-26a5-48f3-a5e2-173fa94c8fd8.png"
-        }
-      ]
-    },
-    {
-      "id": "67722-38bf0c882a78",
-      "postId": "67743",
-      "title": "마음공부 명상 선 지도자 과정",
-      "start": "2026-12-08",
-      "dateSpans": [
-        {
-          "start": "2026-12-08"
-        }
-      ],
-      "venue": "중앙총부 대각전, 중앙총부 법은관 대회의실",
-      "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
-      "sourceTitle": "중앙교구 알림(11.26)",
-      "evidence": "12월 8일(화), 12월 15일(화)",
-      "reviewStatus": "auto_unverified",
-      "confidence": "medium",
-      "imageUrl": null,
-      "aliases": [
-        "67743-d973824cf32a"
-      ],
-      "regions": [
-        "중앙교구"
-      ],
-      "sources": [
-        {
-          "postId": "67743",
-          "region": "중앙교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
-          "sourceTitle": "중앙교구 알림(11.26)",
-          "imageUrl": null
-        },
-        {
-          "postId": "67722",
-          "region": "중앙교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67722",
-          "sourceTitle": "중앙교구 알림(11.12)",
-          "imageUrl": null
         }
       ]
     },
@@ -4631,6 +5039,47 @@
       ]
     },
     {
+      "id": "67683-49b18b5afc0c",
+      "postId": "67787",
+      "title": "1. 교구 정기교의회",
+      "start": "2026-12-06T14:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-06T14:30:00+09:00"
+        }
+      ],
+      "venue": "충북교구 대법당",
+      "region": "충북교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67787",
+      "sourceTitle": "충북교구 알림",
+      "evidence": "일시 : 12월 6일(일) 오후 2시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/fa48da6a-961a-49b9-89b2-8498ba3527ff.jpg",
+      "aliases": [
+        "67787-dc5b34ba8b05"
+      ],
+      "regions": [
+        "충북교구"
+      ],
+      "sources": [
+        {
+          "postId": "67787",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67787",
+          "sourceTitle": "충북교구 알림",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/fa48da6a-961a-49b9-89b2-8498ba3527ff.jpg"
+        },
+        {
+          "postId": "67683",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67683",
+          "sourceTitle": "충북교구 알림(111.11.13)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/c8fdb83a-75cd-402c-ae8d-aa777304b496.jpg"
+        }
+      ]
+    },
+    {
       "id": "67749-2a6fd0f35cb0",
       "postId": "67781",
       "title": "제3회 교구정기교의회",
@@ -4721,34 +5170,51 @@
       ]
     },
     {
-      "id": "67683-49b18b5afc0c",
-      "postId": "67683",
-      "title": "4. 교구 정기교의회",
-      "start": "2026-12-06T14:30:00+09:00",
+      "id": "67722-c41202208350",
+      "postId": "67782",
+      "title": "교구 정기교의회",
+      "start": "2026-12-06T14:00:00+09:00",
       "dateSpans": [
         {
-          "start": "2026-12-06T14:30:00+09:00"
+          "start": "2026-12-06T14:00:00+09:00"
         }
       ],
-      "venue": "충북교구 대법당",
-      "region": "충북교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67683",
-      "sourceTitle": "충북교구 알림(111.11.13)",
-      "evidence": "일시:12월6일(일) 오후 2시 30분",
+      "venue": "이리교당 3층 대법당",
+      "region": "중앙교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
+      "evidence": "12월 6일(일) 오후 2시",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/c8fdb83a-75cd-402c-ae8d-aa777304b496.jpg",
-      "aliases": [],
+      "imageUrl": null,
+      "aliases": [
+        "67743-c20315c83a4f",
+        "67782-33d447b8f15d"
+      ],
       "regions": [
-        "충북교구"
+        "중앙교구"
       ],
       "sources": [
         {
-          "postId": "67683",
-          "region": "충북교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67683",
-          "sourceTitle": "충북교구 알림(111.11.13)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/c8fdb83a-75cd-402c-ae8d-aa777304b496.jpg"
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        },
+        {
+          "postId": "67743",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
+          "sourceTitle": "중앙교구 알림(11.26)",
+          "imageUrl": null
+        },
+        {
+          "postId": "67722",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67722",
+          "sourceTitle": "중앙교구 알림(11.12)",
+          "imageUrl": null
         }
       ]
     },
@@ -4810,47 +5276,6 @@
       ]
     },
     {
-      "id": "67722-c41202208350",
-      "postId": "67743",
-      "title": "교구 정기교의회",
-      "start": "2026-12-06T14:00:00+09:00",
-      "dateSpans": [
-        {
-          "start": "2026-12-06T14:00:00+09:00"
-        }
-      ],
-      "venue": "이리교당 3층 대법당",
-      "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
-      "sourceTitle": "중앙교구 알림(11.26)",
-      "evidence": "12월 6일(일) 오후 2시",
-      "reviewStatus": "auto_unverified",
-      "confidence": "medium",
-      "imageUrl": null,
-      "aliases": [
-        "67743-c20315c83a4f"
-      ],
-      "regions": [
-        "중앙교구"
-      ],
-      "sources": [
-        {
-          "postId": "67743",
-          "region": "중앙교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
-          "sourceTitle": "중앙교구 알림(11.26)",
-          "imageUrl": null
-        },
-        {
-          "postId": "67722",
-          "region": "중앙교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67722",
-          "sourceTitle": "중앙교구 알림(11.12)",
-          "imageUrl": null
-        }
-      ]
-    },
-    {
       "id": "67771-1cc6fcf91a21",
       "postId": "67771",
       "title": "원더풀 교법퀴즈대회",
@@ -4884,7 +5309,7 @@
     },
     {
       "id": "67743-55ae822d4205",
-      "postId": "67743",
+      "postId": "67782",
       "title": "제 3회 쌍능길 예술산책",
       "start": "2026-12-05T13:00:00+09:00",
       "dateSpans": [
@@ -4894,17 +5319,26 @@
       ],
       "venue": "원광대학교 60주년기념관 아트스페이스홀",
       "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
-      "sourceTitle": "중앙교구 알림(11.26)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
       "evidence": "12월 5일(토) 오후 1시 ~ 3시",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
       "imageUrl": null,
-      "aliases": [],
+      "aliases": [
+        "67782-585831845d79"
+      ],
       "regions": [
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        },
         {
           "postId": "67743",
           "region": "중앙교구",
@@ -4944,18 +5378,26 @@
         "67771-1b5930dc36f8",
         "67776-bd1451e3c3e1",
         "67777-56a8a6607a75",
-        "67781-90c7ff35df6e"
+        "67781-90c7ff35df6e",
+        "67783-a18bc09025b3"
       ],
       "regions": [
+        "서울교구",
         "전북교구",
         "부산울산교구",
         "대전충남교구",
         "광주전남교구",
-        "서울교구",
         "경기인천교구",
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67783",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+          "sourceTitle": "서울교구 알림(12월 3일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/fcce6950-5a9d-4f41-a6ca-0771325c7ec5.png"
+        },
         {
           "postId": "67781",
           "region": "전북교구",
@@ -5051,7 +5493,7 @@
     },
     {
       "id": "67722-e1d99ff12648",
-      "postId": "67743",
+      "postId": "67782",
       "title": "제 9차 봉공학술대회",
       "start": "2026-12-04T13:30:00+09:00",
       "dateSpans": [
@@ -5061,19 +5503,27 @@
       ],
       "venue": "중앙총부 법은관 대회의실",
       "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67743",
-      "sourceTitle": "중앙교구 알림(11.26)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+      "sourceTitle": "중앙교구 알림(12.03)",
       "evidence": "12월 4일(금) 13:30 ~ 17:20",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
       "imageUrl": null,
       "aliases": [
-        "67743-21f166a6e85a"
+        "67743-21f166a6e85a",
+        "67782-25bdba1933a4"
       ],
       "regions": [
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        },
         {
           "postId": "67743",
           "region": "중앙교구",
@@ -5092,7 +5542,7 @@
     },
     {
       "id": "67448-45366ca1e093",
-      "postId": "67759",
+      "postId": "67788",
       "title": "심심풀이",
       "start": "2026-12-03",
       "dateSpans": [
@@ -5105,12 +5555,12 @@
       ],
       "venue": "강원중학교",
       "region": "강원교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67759",
-      "sourceTitle": "강원교구 알림 (111.11.27)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67788",
+      "sourceTitle": "강원교구 알림(111.12.4)",
       "evidence": "날짜: 12.3(목), 12.11(금)",
       "reviewStatus": "auto_unverified",
       "confidence": "low",
-      "imageUrl": "https://won.or.kr/api/files/FILE9999/download/d6fe3f96-dbfc-4c86-a1cd-4d399f004cde.png",
+      "imageUrl": "https://won.or.kr/api/files/FILE9999/download/94097378-eb19-49af-af0e-ca9668683c5c.png",
       "aliases": [
         "67176-53f3f6a6a2be",
         "67202-db9f8e7f58e2",
@@ -5131,12 +5581,20 @@
         "67663-6892366284cd",
         "67684-7490d6fe2b8d",
         "67726-d6a9a98d2af7",
-        "67759-f85a873da1b5"
+        "67759-f85a873da1b5",
+        "67788-526a5619de18"
       ],
       "regions": [
         "강원교구"
       ],
       "sources": [
+        {
+          "postId": "67788",
+          "region": "강원교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67788",
+          "sourceTitle": "강원교구 알림(111.12.4)",
+          "imageUrl": "https://won.or.kr/api/files/FILE9999/download/94097378-eb19-49af-af0e-ca9668683c5c.png"
+        },
         {
           "postId": "67759",
           "region": "강원교구",
