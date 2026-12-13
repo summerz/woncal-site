@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-12T05:42:16.966382+00:00",
-  "sampleSize": 284,
+  "generatedAt": "2026-12-13T05:40:39.850197+00:00",
+  "sampleSize": 285,
   "posts": [
+    {
+      "id": "67836",
+      "title": "군종교구 원기 111년 군교화 결산 영상입니다.",
+      "region": "군종교구",
+      "publishedAt": "2026-12-13T05:10:59.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67836",
+      "imageCount": 0,
+      "errors": [],
+      "status": "no_schedule",
+      "eventCount": 0
+    },
     {
       "id": "67835",
       "title": "강원교구 알림(111.12.11)",
