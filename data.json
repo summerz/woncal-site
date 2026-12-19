@@ -1,7 +1,62 @@
 {
-  "generatedAt": "2026-12-18T05:41:21.651978+00:00",
-  "sampleSize": 293,
+  "generatedAt": "2026-12-19T05:42:00.700682+00:00",
+  "sampleSize": 298,
   "posts": [
+    {
+      "id": "67859",
+      "title": "강원교구 알림(111.12.18)",
+      "region": "강원교구",
+      "publishedAt": "2026-12-18T07:22:52.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67859",
+      "imageCount": 5,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 2
+    },
+    {
+      "id": "67856",
+      "title": "충북교구 알림(12/18)",
+      "region": "충북교구",
+      "publishedAt": "2026-12-18T01:35:52.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67856",
+      "imageCount": 6,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 2
+    },
+    {
+      "id": "67855",
+      "title": "제주교구 현장소식 12.18",
+      "region": "제주교구",
+      "publishedAt": "2026-12-18T01:33:01.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+      "imageCount": 13,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 4
+    },
+    {
+      "id": "67854",
+      "title": "[부산울산교구 공지 111.12.17]",
+      "region": "부산울산교구",
+      "publishedAt": "2026-12-18T00:58:24.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67854",
+      "imageCount": 7,
+      "errors": [],
+      "status": "needs_review",
+      "eventCount": 0
+    },
+    {
+      "id": "67853",
+      "title": "서울교구 알림(12월 17일)",
+      "region": "서울교구",
+      "publishedAt": "2026-12-17T12:22:39.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+      "imageCount": 8,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 5
+    },
     {
       "id": "67851",
       "title": "전북교구 알림(111.12.17)",
@@ -3271,7 +3326,7 @@
     },
     {
       "id": "67835-ef0fecc498d2",
-      "postId": "67835",
+      "postId": "67859",
       "title": "02. 청소년 스키캠프",
       "start": "2027-02-22",
       "dateSpans": [
@@ -3281,17 +3336,26 @@
       ],
       "venue": "정선 하이원리조트",
       "region": "강원교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67835",
-      "sourceTitle": "강원교구 알림(111.12.11)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67859",
+      "sourceTitle": "강원교구 알림(111.12.18)",
       "evidence": "날짜: 2.22(월)~24(수)",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/14dc1bed-b1f1-4c3d-add5-6cf89be717bc.png",
-      "aliases": [],
+      "imageUrl": "https://won.or.kr/api/files/FILE9999/download/1c237946-2e98-4784-a03e-5cd177238654.png",
+      "aliases": [
+        "67859-e66b825241fb"
+      ],
       "regions": [
         "강원교구"
       ],
       "sources": [
+        {
+          "postId": "67859",
+          "region": "강원교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67859",
+          "sourceTitle": "강원교구 알림(111.12.18)",
+          "imageUrl": "https://won.or.kr/api/files/FILE9999/download/1c237946-2e98-4784-a03e-5cd177238654.png"
+        },
         {
           "postId": "67835",
           "region": "강원교구",
@@ -3384,6 +3448,38 @@
       ]
     },
     {
+      "id": "67853-eabe2198ea4a",
+      "postId": "67853",
+      "title": "단전주선• 서원문독경선 • 공원정소리선•요가• 숲속명상•절수행 • 문답•감정•회화 • 차담",
+      "start": "2027-01-25",
+      "dateSpans": [
+        {
+          "start": "2027-01-25"
+        }
+      ],
+      "venue": "원불교 오덕훈련원",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+      "sourceTitle": "서울교구 알림(12월 17일)",
+      "evidence": "2027. 1. 25(월)~ 29(금)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/d9c28d30-41dc-450a-99d9-a2bb260ad20b.png",
+      "aliases": [],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67853",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+          "sourceTitle": "서울교구 알림(12월 17일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/d9c28d30-41dc-450a-99d9-a2bb260ad20b.png"
+        }
+      ]
+    },
+    {
       "id": "67799-11d39c82fec1",
       "postId": "67848",
       "title": "신년하례",
@@ -3453,6 +3549,38 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67850",
           "sourceTitle": "중앙교구 알림(12.17)",
           "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "67855-2882ef8ec423",
+      "postId": "67855",
+      "title": "종법사님 신년하례",
+      "start": "2027-01-19",
+      "dateSpans": [
+        {
+          "start": "2027-01-19"
+        }
+      ],
+      "venue": "중앙총부 법무실",
+      "region": "제주교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+      "sourceTitle": "제주교구 현장소식 12.18",
+      "evidence": "일시 : 원기 112년 1월 19일(화)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/96e30186-de96-41ae-8c9d-ee8ac555a66f.png",
+      "aliases": [],
+      "regions": [
+        "제주교구"
+      ],
+      "sources": [
+        {
+          "postId": "67855",
+          "region": "제주교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+          "sourceTitle": "제주교구 현장소식 12.18",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/96e30186-de96-41ae-8c9d-ee8ac555a66f.png"
         }
       ]
     },
@@ -3531,6 +3659,38 @@
       ]
     },
     {
+      "id": "67856-eeac40481d4c",
+      "postId": "67856",
+      "title": "1. 교구 신년하례",
+      "start": "2027-01-17T14:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2027-01-17T14:30:00+09:00"
+        }
+      ],
+      "venue": "교구청 대법당",
+      "region": "충북교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67856",
+      "sourceTitle": "충북교구 알림(12/18)",
+      "evidence": "일시 : 112년 1월 17일(일) 오후 2시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a8aef82e-5cac-4e2e-bb8a-51dec8925470.jpg",
+      "aliases": [],
+      "regions": [
+        "충북교구"
+      ],
+      "sources": [
+        {
+          "postId": "67856",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67856",
+          "sourceTitle": "충북교구 알림(12/18)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a8aef82e-5cac-4e2e-bb8a-51dec8925470.jpg"
+        }
+      ]
+    },
+    {
       "id": "67848-5ee6173ddc50",
       "postId": "67848",
       "title": "여성회 윌례회",
@@ -3591,6 +3751,38 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67850",
           "sourceTitle": "중앙교구 알림(12.17)",
           "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "67855-cadf8220304a",
+      "postId": "67855",
+      "title": "제주교구 부임법회",
+      "start": "2027-01-17T10:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2027-01-17T10:30:00+09:00"
+        }
+      ],
+      "venue": "제주교당 대각전",
+      "region": "제주교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+      "sourceTitle": "제주교구 현장소식 12.18",
+      "evidence": "일시 : 원기 112년 1월 17일(일) 오전 10시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/96e30186-de96-41ae-8c9d-ee8ac555a66f.png",
+      "aliases": [],
+      "regions": [
+        "제주교구"
+      ],
+      "sources": [
+        {
+          "postId": "67855",
+          "region": "제주교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+          "sourceTitle": "제주교구 현장소식 12.18",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/96e30186-de96-41ae-8c9d-ee8ac555a66f.png"
         }
       ]
     },
@@ -3742,6 +3934,38 @@
       ]
     },
     {
+      "id": "67855-a539c30ab8ad",
+      "postId": "67855",
+      "title": "제주교구 이임법회",
+      "start": "2027-01-10T10:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2027-01-10T10:30:00+09:00"
+        }
+      ],
+      "venue": "제주교당 대각전",
+      "region": "제주교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+      "sourceTitle": "제주교구 현장소식 12.18",
+      "evidence": "일시 : 원기 112년 1월 10일(일) 오전 10시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/96e30186-de96-41ae-8c9d-ee8ac555a66f.png",
+      "aliases": [],
+      "regions": [
+        "제주교구"
+      ],
+      "sources": [
+        {
+          "postId": "67855",
+          "region": "제주교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+          "sourceTitle": "제주교구 현장소식 12.18",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/96e30186-de96-41ae-8c9d-ee8ac555a66f.png"
+        }
+      ]
+    },
+    {
       "id": "67799-0c0016cb286f",
       "postId": "67848",
       "title": "이임인사",
@@ -3779,6 +4003,70 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67799",
           "sourceTitle": "대구경북교구 111.12.10. 교구알림",
           "imageUrl": "https://won.or.kr/api/files/FILE0002/download/f80ae4f5-8dc3-4e6d-a261-51eeccac02c3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "67853-f86e00f221dd",
+      "postId": "67853",
+      "title": "정항승급기도 안내",
+      "start": "2027-01-09T10:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2027-01-09T10:30:00+09:00"
+        }
+      ],
+      "venue": "유튜브 오덕훈련원TV 채널",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+      "sourceTitle": "서울교구 알림(12월 17일)",
+      "evidence": "D 일시: 원기 112년 1월 9일(토) 오전 10시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/4164b5ab-fd64-4bcb-8311-44b9b38b3bc5.png",
+      "aliases": [],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67853",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+          "sourceTitle": "서울교구 알림(12월 17일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/4164b5ab-fd64-4bcb-8311-44b9b38b3bc5.png"
+        }
+      ]
+    },
+    {
+      "id": "67856-5b55c7ba253d",
+      "postId": "67856",
+      "title": "2. 교화기획위원회",
+      "start": "2027-01-07T10:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2027-01-07T10:30:00+09:00"
+        }
+      ],
+      "venue": "교구사무국",
+      "region": "충북교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67856",
+      "sourceTitle": "충북교구 알림(12/18)",
+      "evidence": "일시 : 112년 1월 7일(목) 오전 10시 30분",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a8aef82e-5cac-4e2e-bb8a-51dec8925470.jpg",
+      "aliases": [],
+      "regions": [
+        "충북교구"
+      ],
+      "sources": [
+        {
+          "postId": "67856",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67856",
+          "sourceTitle": "충북교구 알림(12/18)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a8aef82e-5cac-4e2e-bb8a-51dec8925470.jpg"
         }
       ]
     },
@@ -3857,7 +4145,7 @@
     },
     {
       "id": "67835-e803d0f35303",
-      "postId": "67835",
+      "postId": "67859",
       "title": "01. 어린이 랜선 겨울훈련",
       "start": "2027-01-04",
       "dateSpans": [
@@ -3867,23 +4155,64 @@
       ],
       "venue": "Zoom & 춘천 엘리시안 강촌 눈썰매장",
       "region": "강원교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67835",
-      "sourceTitle": "강원교구 알림(111.12.11)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67859",
+      "sourceTitle": "강원교구 알림(111.12.18)",
       "evidence": "일시: 1.4(월)~9(토) 저녁 9시~9시 30분",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/14dc1bed-b1f1-4c3d-add5-6cf89be717bc.png",
-      "aliases": [],
+      "imageUrl": "https://won.or.kr/api/files/FILE9999/download/1c237946-2e98-4784-a03e-5cd177238654.png",
+      "aliases": [
+        "67859-5095dd90c270"
+      ],
       "regions": [
         "강원교구"
       ],
       "sources": [
+        {
+          "postId": "67859",
+          "region": "강원교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67859",
+          "sourceTitle": "강원교구 알림(111.12.18)",
+          "imageUrl": "https://won.or.kr/api/files/FILE9999/download/1c237946-2e98-4784-a03e-5cd177238654.png"
+        },
         {
           "postId": "67835",
           "region": "강원교구",
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67835",
           "sourceTitle": "강원교구 알림(111.12.11)",
           "imageUrl": "https://won.or.kr/api/files/FILE0002/download/14dc1bed-b1f1-4c3d-add5-6cf89be717bc.png"
+        }
+      ]
+    },
+    {
+      "id": "67855-065edb2dda0c",
+      "postId": "67855",
+      "title": "원기 112년 교구신년하례",
+      "start": "2027-01-01T14:00:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2027-01-01T14:00:00+09:00"
+        }
+      ],
+      "venue": "제주교당 대각전",
+      "region": "제주교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+      "sourceTitle": "제주교구 현장소식 12.18",
+      "evidence": "일시 : 원기 112년 1월 1일(금) 오후 2시",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/96e30186-de96-41ae-8c9d-ee8ac555a66f.png",
+      "aliases": [],
+      "regions": [
+        "제주교구"
+      ],
+      "sources": [
+        {
+          "postId": "67855",
+          "region": "제주교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67855",
+          "sourceTitle": "제주교구 현장소식 12.18",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/96e30186-de96-41ae-8c9d-ee8ac555a66f.png"
         }
       ]
     },
@@ -4297,7 +4626,7 @@
     },
     {
       "id": "67783-c1d467698921",
-      "postId": "67807",
+      "postId": "67853",
       "title": "기도법회",
       "start": "2026-12-21",
       "dateSpans": [
@@ -4307,19 +4636,27 @@
       ],
       "venue": "",
       "region": "서울교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67807",
-      "sourceTitle": "서울교구 알림(12월 10일)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+      "sourceTitle": "서울교구 알림(12월 17일)",
       "evidence": "D 일시: 12월 21일",
       "reviewStatus": "auto_unverified",
       "confidence": "low",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bc182b84-119c-4a75-b708-9a399e7df758.png",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bcd4ab2a-1900-422f-9249-473ac670ae0f.png",
       "aliases": [
-        "67807-39f92bcc7eea"
+        "67807-39f92bcc7eea",
+        "67853-f9bcc1cf059f"
       ],
       "regions": [
         "서울교구"
       ],
       "sources": [
+        {
+          "postId": "67853",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+          "sourceTitle": "서울교구 알림(12월 17일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bcd4ab2a-1900-422f-9249-473ac670ae0f.png"
+        },
         {
           "postId": "67807",
           "region": "서울교구",
@@ -4589,6 +4926,111 @@
       ]
     },
     {
+      "id": "67853-860ff90db195",
+      "postId": "67853",
+      "title": "청운회 7차 사랑의 연탄나눔운동 안내",
+      "start": "2026-12-19T09:30:00+09:00",
+      "dateSpans": [
+        {
+          "start": "2026-12-19T09:30:00+09:00"
+        }
+      ],
+      "venue": "미정",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+      "sourceTitle": "서울교구 알림(12월 17일)",
+      "evidence": "D 일시: 원기 111년 12월 19일 오전 9시 30분 ~ 11시(점심식사 후 해산)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bcd4ab2a-1900-422f-9249-473ac670ae0f.png",
+      "aliases": [],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67853",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+          "sourceTitle": "서울교구 알림(12월 17일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bcd4ab2a-1900-422f-9249-473ac670ae0f.png"
+        }
+      ]
+    },
+    {
+      "id": "67678-b6b45e31784c",
+      "postId": "67853",
+      "title": "따뜻한 겨울을 선물하는 사랑의 연탄나눔은",
+      "start": "2026-12-19",
+      "dateSpans": [
+        {
+          "start": "2026-12-19"
+        }
+      ],
+      "venue": "미정(본부 지정)",
+      "region": "서울교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+      "sourceTitle": "서울교구 알림(12월 17일)",
+      "evidence": "일시 : 원기111년(2026) 12월 19(토)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bcd4ab2a-1900-422f-9249-473ac670ae0f.png",
+      "aliases": [
+        "67723-a2f444c50e7a",
+        "67750-d0c631da1a83",
+        "67783-9952b3676c65",
+        "67807-b50d6fcb5576",
+        "67853-1bead98e36af"
+      ],
+      "regions": [
+        "서울교구"
+      ],
+      "sources": [
+        {
+          "postId": "67853",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67853",
+          "sourceTitle": "서울교구 알림(12월 17일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bcd4ab2a-1900-422f-9249-473ac670ae0f.png"
+        },
+        {
+          "postId": "67807",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67807",
+          "sourceTitle": "서울교구 알림(12월 10일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bc182b84-119c-4a75-b708-9a399e7df758.png"
+        },
+        {
+          "postId": "67783",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
+          "sourceTitle": "서울교구 알림(12월 3일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/1c3e6a76-2999-40db-ab37-24a3ee7c160d.png"
+        },
+        {
+          "postId": "67750",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67750",
+          "sourceTitle": "서울교구 알림(11월 26일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/0a301af2-987e-4e4a-b144-a739974ad5ab.png"
+        },
+        {
+          "postId": "67723",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67723",
+          "sourceTitle": "서울교구 알림(11월 19일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/d47b2723-93ee-4e04-b51e-59465cd8929b.png"
+        },
+        {
+          "postId": "67678",
+          "region": "서울교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67678",
+          "sourceTitle": "서울교구 알림(11월 12일)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/5395705e-02a6-4b2d-84c1-bb80d6b05f24.png"
+        }
+      ]
+    },
+    {
       "id": "67748-e0cbc204f7a4",
       "postId": "67848",
       "title": "선산교당 종재식",
@@ -4642,71 +5084,6 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67748",
           "sourceTitle": "대구경북교구 111.11.26. 교구알림",
           "imageUrl": "https://won.or.kr/api/files/FILE0002/download/6ae9981b-e8b6-4e5c-912b-19c2e3feea53.jpg"
-        }
-      ]
-    },
-    {
-      "id": "67678-b6b45e31784c",
-      "postId": "67807",
-      "title": "따뜻한 겨울을 선물하는 사랑의 연탄나눔은",
-      "start": "2026-12-19",
-      "dateSpans": [
-        {
-          "start": "2026-12-19"
-        }
-      ],
-      "venue": "미정(본부 지정)",
-      "region": "서울교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67807",
-      "sourceTitle": "서울교구 알림(12월 10일)",
-      "evidence": "일시 : 원기111년(2026) 12월 19(토)",
-      "reviewStatus": "auto_unverified",
-      "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bc182b84-119c-4a75-b708-9a399e7df758.png",
-      "aliases": [
-        "67723-a2f444c50e7a",
-        "67750-d0c631da1a83",
-        "67783-9952b3676c65",
-        "67807-b50d6fcb5576"
-      ],
-      "regions": [
-        "서울교구"
-      ],
-      "sources": [
-        {
-          "postId": "67807",
-          "region": "서울교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67807",
-          "sourceTitle": "서울교구 알림(12월 10일)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bc182b84-119c-4a75-b708-9a399e7df758.png"
-        },
-        {
-          "postId": "67783",
-          "region": "서울교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67783",
-          "sourceTitle": "서울교구 알림(12월 3일)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/1c3e6a76-2999-40db-ab37-24a3ee7c160d.png"
-        },
-        {
-          "postId": "67750",
-          "region": "서울교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67750",
-          "sourceTitle": "서울교구 알림(11월 26일)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/0a301af2-987e-4e4a-b144-a739974ad5ab.png"
-        },
-        {
-          "postId": "67723",
-          "region": "서울교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67723",
-          "sourceTitle": "서울교구 알림(11월 19일)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/d47b2723-93ee-4e04-b51e-59465cd8929b.png"
-        },
-        {
-          "postId": "67678",
-          "region": "서울교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67678",
-          "sourceTitle": "서울교구 알림(11월 12일)",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/5395705e-02a6-4b2d-84c1-bb80d6b05f24.png"
         }
       ]
     },
