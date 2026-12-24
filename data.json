@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-19T05:42:00.700682+00:00",
-  "sampleSize": 298,
+  "generatedAt": "2026-12-24T05:38:53.270331+00:00",
+  "sampleSize": 300,
   "posts": [
+    {
+      "id": "67872",
+      "title": "충북교구 알림(12/24)",
+      "region": "충북교구",
+      "publishedAt": "2026-12-24T05:17:20.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67872",
+      "imageCount": 5,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 2
+    },
+    {
+      "id": "67870",
+      "title": "경남교구 공지 111.12.24.",
+      "region": "경남교구",
+      "publishedAt": "2026-12-24T00:27:20.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67870",
+      "imageCount": 0,
+      "errors": [],
+      "status": "needs_review",
+      "eventCount": 0
+    },
     {
       "id": "67859",
       "title": "강원교구 알림(111.12.18)",
@@ -3676,11 +3698,20 @@
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
       "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a8aef82e-5cac-4e2e-bb8a-51dec8925470.jpg",
-      "aliases": [],
+      "aliases": [
+        "67872-4bd50c844941"
+      ],
       "regions": [
         "충북교구"
       ],
       "sources": [
+        {
+          "postId": "67872",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67872",
+          "sourceTitle": "충북교구 알림(12/24)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/af1a6921-9894-4c1f-a467-d862e5957262.jpg"
+        },
         {
           "postId": "67856",
           "region": "충북교구",
@@ -4040,7 +4071,7 @@
     },
     {
       "id": "67856-5b55c7ba253d",
-      "postId": "67856",
+      "postId": "67872",
       "title": "2. 교화기획위원회",
       "start": "2027-01-07T10:30:00+09:00",
       "dateSpans": [
@@ -4050,17 +4081,26 @@
       ],
       "venue": "교구사무국",
       "region": "충북교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67856",
-      "sourceTitle": "충북교구 알림(12/18)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67872",
+      "sourceTitle": "충북교구 알림(12/24)",
       "evidence": "일시 : 112년 1월 7일(목) 오전 10시 30분",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a8aef82e-5cac-4e2e-bb8a-51dec8925470.jpg",
-      "aliases": [],
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/af1a6921-9894-4c1f-a467-d862e5957262.jpg",
+      "aliases": [
+        "67872-898cc65023c5"
+      ],
       "regions": [
         "충북교구"
       ],
       "sources": [
+        {
+          "postId": "67872",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67872",
+          "sourceTitle": "충북교구 알림(12/24)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/af1a6921-9894-4c1f-a467-d862e5957262.jpg"
+        },
         {
           "postId": "67856",
           "region": "충북교구",
