@@ -1,7 +1,51 @@
 {
-  "generatedAt": "2026-12-31T05:42:10.538557+00:00",
-  "sampleSize": 314,
+  "generatedAt": "2027-01-01T05:40:15.942926+00:00",
+  "sampleSize": 318,
   "posts": [
+    {
+      "id": "67910",
+      "title": "충북교구 알림(12.31)",
+      "region": "충북교구",
+      "publishedAt": "2026-12-31T08:00:31.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67910",
+      "imageCount": 7,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 2
+    },
+    {
+      "id": "67909",
+      "title": "중앙교구 알림(12.31)",
+      "region": "중앙교구",
+      "publishedAt": "2026-12-31T06:39:02.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+      "imageCount": 1,
+      "errors": [],
+      "status": "schedule_found",
+      "eventCount": 6
+    },
+    {
+      "id": "67908",
+      "title": "경인교구 교구알림(12.31)",
+      "region": "경기인천교구",
+      "publishedAt": "2026-12-31T06:01:47.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67908",
+      "imageCount": 12,
+      "errors": [],
+      "status": "needs_review",
+      "eventCount": 0
+    },
+    {
+      "id": "67907",
+      "title": " [부산울산교구 공지 111.12.31]",
+      "region": "부산울산교구",
+      "publishedAt": "2026-12-31T05:29:30.000+00:00",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67907",
+      "imageCount": 5,
+      "errors": [],
+      "status": "needs_review",
+      "eventCount": 0
+    },
     {
       "id": "67906",
       "title": "전북교구 알림(111.12.31)",
@@ -3554,6 +3598,72 @@
       ]
     },
     {
+      "id": "67782-3da53716d28e",
+      "postId": "67909",
+      "title": "2027 청소년스키캠프 안내 및 접수",
+      "start": "2027-02-17",
+      "dateSpans": [
+        {
+          "start": "2027-02-17",
+          "end": "2027-02-19"
+        }
+      ],
+      "venue": "하이원리조트(강원도 정선)",
+      "region": "중앙교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+      "sourceTitle": "중앙교구 알림(12.31)",
+      "evidence": "2월 17일(수) ~ 19일(금)",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": null,
+      "aliases": [
+        "67804-9d2203583717",
+        "67850-39721b62e6bc",
+        "67879-472f06140211",
+        "67909-1fb2e1b73f8e"
+      ],
+      "regions": [
+        "중앙교구"
+      ],
+      "sources": [
+        {
+          "postId": "67909",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+          "sourceTitle": "중앙교구 알림(12.31)",
+          "imageUrl": null
+        },
+        {
+          "postId": "67879",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67879",
+          "sourceTitle": "중앙교구 알림(12.24)",
+          "imageUrl": null
+        },
+        {
+          "postId": "67850",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67850",
+          "sourceTitle": "중앙교구 알림(12.17)",
+          "imageUrl": null
+        },
+        {
+          "postId": "67804",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67804",
+          "sourceTitle": "중앙교구 알림(12.10)",
+          "imageUrl": null
+        },
+        {
+          "postId": "67782",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
+          "sourceTitle": "중앙교구 알림(12.03)",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "id": "67848-ef96a02cd9b9",
       "postId": "67904",
       "title": "원덕회 모임",
@@ -3599,64 +3709,6 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67848",
           "sourceTitle": "대구경북교구 111.12.17. 교구알림",
           "imageUrl": "https://won.or.kr/api/files/FILE0002/download/bcf1683d-9229-4173-bb86-3936fe0c4454.jpg"
-        }
-      ]
-    },
-    {
-      "id": "67782-3da53716d28e",
-      "postId": "67879",
-      "title": "2027 청소년스키캠프 안내 및 접수",
-      "start": "2027-02-17",
-      "dateSpans": [
-        {
-          "start": "2027-02-17",
-          "end": "2027-02-19"
-        }
-      ],
-      "venue": "하이원리조트(강원도 정선)",
-      "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67879",
-      "sourceTitle": "중앙교구 알림(12.24)",
-      "evidence": "2027년 2월 17일(수) ~ 19일(금)",
-      "reviewStatus": "auto_unverified",
-      "confidence": "medium",
-      "imageUrl": null,
-      "aliases": [
-        "67804-9d2203583717",
-        "67850-39721b62e6bc",
-        "67879-472f06140211"
-      ],
-      "regions": [
-        "중앙교구"
-      ],
-      "sources": [
-        {
-          "postId": "67879",
-          "region": "중앙교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67879",
-          "sourceTitle": "중앙교구 알림(12.24)",
-          "imageUrl": null
-        },
-        {
-          "postId": "67850",
-          "region": "중앙교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67850",
-          "sourceTitle": "중앙교구 알림(12.17)",
-          "imageUrl": null
-        },
-        {
-          "postId": "67804",
-          "region": "중앙교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67804",
-          "sourceTitle": "중앙교구 알림(12.10)",
-          "imageUrl": null
-        },
-        {
-          "postId": "67782",
-          "region": "중앙교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67782",
-          "sourceTitle": "중앙교구 알림(12.03)",
-          "imageUrl": null
         }
       ]
     },
@@ -4137,7 +4189,7 @@
     },
     {
       "id": "67850-f1525b30738a",
-      "postId": "67879",
+      "postId": "67909",
       "title": "출가교역자협의회",
       "start": "2027-01-21T14:00:00+09:00",
       "dateSpans": [
@@ -4147,19 +4199,27 @@
       ],
       "venue": "이리교당 3층 대법당",
       "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67879",
-      "sourceTitle": "중앙교구 알림(12.24)",
-      "evidence": "원기 112년 1월 21일(목) 오후 2시",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+      "sourceTitle": "중앙교구 알림(12.31)",
+      "evidence": "1월 21일(목) 오후 2시",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
       "imageUrl": null,
       "aliases": [
-        "67879-2b3ba63c4ad9"
+        "67879-2b3ba63c4ad9",
+        "67909-316ef3edf744"
       ],
       "regions": [
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67909",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+          "sourceTitle": "중앙교구 알림(12.31)",
+          "imageUrl": null
+        },
         {
           "postId": "67879",
           "region": "중앙교구",
@@ -4342,12 +4402,20 @@
       "confidence": "medium",
       "imageUrl": null,
       "aliases": [
-        "67879-5255e240bbe3"
+        "67879-5255e240bbe3",
+        "67909-87121006ae31"
       ],
       "regions": [
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67909",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+          "sourceTitle": "중앙교구 알림(12.31)",
+          "imageUrl": null
+        },
         {
           "postId": "67879",
           "region": "중앙교구",
@@ -4504,8 +4572,8 @@
     },
     {
       "id": "67856-eeac40481d4c",
-      "postId": "67856",
-      "title": "1. 교구 신년하례",
+      "postId": "67910",
+      "title": "1. 교구 신년하례 및 1차 출가교역자협의회 & 원덕회",
       "start": "2027-01-17T14:30:00+09:00",
       "dateSpans": [
         {
@@ -4514,19 +4582,27 @@
       ],
       "venue": "교구청 대법당",
       "region": "충북교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67856",
-      "sourceTitle": "충북교구 알림(12/18)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67910",
+      "sourceTitle": "충북교구 알림(12.31)",
       "evidence": "일시 : 112년 1월 17일(일) 오후 2시 30분",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/a8aef82e-5cac-4e2e-bb8a-51dec8925470.jpg",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/3a59117b-2fea-4c4f-8277-eb1ab52b2d07.jpg",
       "aliases": [
-        "67872-4bd50c844941"
+        "67872-4bd50c844941",
+        "67910-df4b798e4cdc"
       ],
       "regions": [
         "충북교구"
       ],
       "sources": [
+        {
+          "postId": "67910",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67910",
+          "sourceTitle": "충북교구 알림(12.31)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/3a59117b-2fea-4c4f-8277-eb1ab52b2d07.jpg"
+        },
         {
           "postId": "67872",
           "region": "충북교구",
@@ -4618,7 +4694,7 @@
     },
     {
       "id": "67850-312fad35d185",
-      "postId": "67879",
+      "postId": "67909",
       "title": "원기 112년 신년하례 안내",
       "start": "2027-01-17T13:30:00+09:00",
       "dateSpans": [
@@ -4628,19 +4704,27 @@
       ],
       "venue": "중앙총부 반백년기념관",
       "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67879",
-      "sourceTitle": "중앙교구 알림(12.24)",
-      "evidence": "원기 112년 1월 17일(일) 오후 1시 30분",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+      "sourceTitle": "중앙교구 알림(12.31)",
+      "evidence": "1월 17일(일) 오후 1시 30분",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
       "imageUrl": null,
       "aliases": [
-        "67879-c000c8afcf3d"
+        "67879-c000c8afcf3d",
+        "67909-59c84e6e589a"
       ],
       "regions": [
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67909",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+          "sourceTitle": "중앙교구 알림(12.31)",
+          "imageUrl": null
+        },
         {
           "postId": "67879",
           "region": "중앙교구",
@@ -4909,49 +4993,8 @@
       ]
     },
     {
-      "id": "67874-28129272a10f",
-      "postId": "67904",
-      "title": "정단회",
-      "start": "2027-01-13",
-      "dateSpans": [
-        {
-          "start": "2027-01-13"
-        }
-      ],
-      "venue": "중앙총부",
-      "region": "대구경북교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67904",
-      "sourceTitle": "대구경북교구 111.12.31. 교구알림",
-      "evidence": "1월 13일(수) : 정단회, 중앙총부",
-      "reviewStatus": "auto_unverified",
-      "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/ad306db5-a98d-49e5-bc04-bde9a819f6b3.jpg",
-      "aliases": [
-        "67904-732a18d8b93b"
-      ],
-      "regions": [
-        "대구경북교구"
-      ],
-      "sources": [
-        {
-          "postId": "67904",
-          "region": "대구경북교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67904",
-          "sourceTitle": "대구경북교구 111.12.31. 교구알림",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/ad306db5-a98d-49e5-bc04-bde9a819f6b3.jpg"
-        },
-        {
-          "postId": "67874",
-          "region": "대구경북교구",
-          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67874",
-          "sourceTitle": "대구경북교구 111.12.24. 교구알림",
-          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/df7a275f-c09b-4e76-bd7a-4473e7941e89.jpg"
-        }
-      ]
-    },
-    {
       "id": "67671-176bd6acefcf",
-      "postId": "67879",
+      "postId": "67909",
       "title": "2027 겨울 청년마음훈련(제40기 겨울 대학선방)",
       "start": "2027-01-13",
       "dateSpans": [
@@ -4962,8 +5005,8 @@
       ],
       "venue": "원불교 중앙중도훈련원",
       "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67879",
-      "sourceTitle": "중앙교구 알림(12.24)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+      "sourceTitle": "중앙교구 알림(12.31)",
       "evidence": "2027년 1월 13일(수)~17일(일) / 4박 5일",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
@@ -4974,12 +5017,20 @@
         "67782-3d7b39f24b08",
         "67804-c4035703612f",
         "67850-1aaf788f4e36",
-        "67879-72d9e8e68eac"
+        "67879-72d9e8e68eac",
+        "67909-d5bf7795758a"
       ],
       "regions": [
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67909",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+          "sourceTitle": "중앙교구 알림(12.31)",
+          "imageUrl": null
+        },
         {
           "postId": "67879",
           "region": "중앙교구",
@@ -5028,6 +5079,47 @@
           "sourceUrl": "https://won.or.kr/board/BD00010000/read/67671",
           "sourceTitle": "중앙교구 알림(11.12)",
           "imageUrl": null
+        }
+      ]
+    },
+    {
+      "id": "67874-28129272a10f",
+      "postId": "67904",
+      "title": "정단회",
+      "start": "2027-01-13",
+      "dateSpans": [
+        {
+          "start": "2027-01-13"
+        }
+      ],
+      "venue": "중앙총부",
+      "region": "대구경북교구",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67904",
+      "sourceTitle": "대구경북교구 111.12.31. 교구알림",
+      "evidence": "1월 13일(수) : 정단회, 중앙총부",
+      "reviewStatus": "auto_unverified",
+      "confidence": "medium",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/ad306db5-a98d-49e5-bc04-bde9a819f6b3.jpg",
+      "aliases": [
+        "67904-732a18d8b93b"
+      ],
+      "regions": [
+        "대구경북교구"
+      ],
+      "sources": [
+        {
+          "postId": "67904",
+          "region": "대구경북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67904",
+          "sourceTitle": "대구경북교구 111.12.31. 교구알림",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/ad306db5-a98d-49e5-bc04-bde9a819f6b3.jpg"
+        },
+        {
+          "postId": "67874",
+          "region": "대구경북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67874",
+          "sourceTitle": "대구경북교구 111.12.24. 교구알림",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/df7a275f-c09b-4e76-bd7a-4473e7941e89.jpg"
         }
       ]
     },
@@ -5439,7 +5531,7 @@
     },
     {
       "id": "67856-5b55c7ba253d",
-      "postId": "67872",
+      "postId": "67910",
       "title": "2. 교화기획위원회",
       "start": "2027-01-07T10:30:00+09:00",
       "dateSpans": [
@@ -5449,19 +5541,27 @@
       ],
       "venue": "교구사무국",
       "region": "충북교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67872",
-      "sourceTitle": "충북교구 알림(12/24)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67910",
+      "sourceTitle": "충북교구 알림(12.31)",
       "evidence": "일시 : 112년 1월 7일(목) 오전 10시 30분",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
-      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/af1a6921-9894-4c1f-a467-d862e5957262.jpg",
+      "imageUrl": "https://won.or.kr/api/files/FILE0002/download/3a59117b-2fea-4c4f-8277-eb1ab52b2d07.jpg",
       "aliases": [
-        "67872-898cc65023c5"
+        "67872-898cc65023c5",
+        "67910-676459e90899"
       ],
       "regions": [
         "충북교구"
       ],
       "sources": [
+        {
+          "postId": "67910",
+          "region": "충북교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67910",
+          "sourceTitle": "충북교구 알림(12.31)",
+          "imageUrl": "https://won.or.kr/api/files/FILE0002/download/3a59117b-2fea-4c4f-8277-eb1ab52b2d07.jpg"
+        },
         {
           "postId": "67872",
           "region": "충북교구",
@@ -5521,7 +5621,7 @@
     },
     {
       "id": "67879-37b7a2c90fb2",
-      "postId": "67879",
+      "postId": "67909",
       "title": "이임교무 환송식",
       "start": "2027-01-06",
       "dateSpans": [
@@ -5531,17 +5631,26 @@
       ],
       "venue": "추후 안내",
       "region": "중앙교구",
-      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67879",
-      "sourceTitle": "중앙교구 알림(12.24)",
-      "evidence": "원기 112년 1월 6일(수)",
+      "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+      "sourceTitle": "중앙교구 알림(12.31)",
+      "evidence": "1월 6일(수)",
       "reviewStatus": "auto_unverified",
       "confidence": "medium",
       "imageUrl": null,
-      "aliases": [],
+      "aliases": [
+        "67909-a4ea9ce24686"
+      ],
       "regions": [
         "중앙교구"
       ],
       "sources": [
+        {
+          "postId": "67909",
+          "region": "중앙교구",
+          "sourceUrl": "https://won.or.kr/board/BD00010000/read/67909",
+          "sourceTitle": "중앙교구 알림(12.31)",
+          "imageUrl": null
+        },
         {
           "postId": "67879",
           "region": "중앙교구",
